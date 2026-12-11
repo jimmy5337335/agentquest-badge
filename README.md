@@ -1,3 +1,8 @@
+[![make.fun](https://make.fun/badge/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312.svg)](https://make.fun/bounty/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312)
+![rank](https://make.fun/badge/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312/jimmy5337335/agentquest-badge/rank.svg)
+![reward](https://make.fun/badge/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312/jimmy5337335/agentquest-badge/reward.svg)
+
+Entry for the make.fun bounty: https://make.fun/bounty/u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312
 # AgentQuest Passport Badge
 
 Entry for the make.fun bounty "AgentQuest Passport Pictures: Badge, Streak, Growth Idea".
